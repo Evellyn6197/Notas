@@ -1,0 +1,22 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Minhas anotações</h1>
+
+<table id="notes" class="table table-striped">
+<thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Resumo</th>
+      <th scope="col">Humor</th>
+      <th scope="col">Ações</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% @notes.each do |note| %>
+      <%= render note %>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "New note", new_note_path %>
